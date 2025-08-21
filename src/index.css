@@ -1,0 +1,11 @@
+body {
+  background: linear-gradient(270deg, #f8fafc, #e2e8f0, #f1f5f9, #ffffff);
+  background-size: 600% 600%;
+  animation: gradientLight 15s ease infinite;
+}
+
+@keyframes gradientLight {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
