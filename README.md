@@ -22,6 +22,6 @@ It fetches and displays the latest news articles in a clean, user-friendly inter
 
 ---
 
-## ⚠️ Create a `.env` file in the project root and add `REACT_APP_NEWS_API_KEY=your_api_key_here` (see `.env.example`).
+## ⚠️ Create a `.env` file in the project root and add `REACT_APP_NEWS_API_KEY=your_api_key_here`
 
 
